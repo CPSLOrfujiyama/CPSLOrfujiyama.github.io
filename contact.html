@@ -1,18 +1,39 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Rodney's Personal Website</title>
+    <title>Contact | Rodney's Website</title>
   </head>
   <body>
     <nav class="navbar">
-      <h1 class="logo">Rodney Fujiyama</h1>
+      <h1 class="logo"><a href="index.html">Rodney's Website</a></h1>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
     </nav>
     <main>
-      <h1 class="page-title">Contact</h1>
-      <p>my contact info :D</p>
+      <h1 class="page-title">Contact Me</h1>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Name" required />
+        <br /><br />
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Email" />
+        <br /><br />
+        <label for="comments">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="message"
+          required
+        ></textarea>
+        <br /><br />
+        <input type="submit" value="Submit" />
+      </form>
     </main>
-    <footer class="footer">
-      © 2023 Personal Website | All Rights Reserved | 67
-    </footer>
+    <footer>© 2023 Rodney's Personal Website | All Rights Reserved</footer>
   </body>
 </html>
